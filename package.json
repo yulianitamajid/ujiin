@@ -6,7 +6,7 @@
   "author": "Ruspian Majid",
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && prisma migrate deploy && next build",
+    "build": "prisma prisma init && prisma generate && next build",
     "start": "next start",
     "lint": "eslint",
     "test": "vitest",
